@@ -1,0 +1,15 @@
+{
+  "name": "Game Dev Advice",
+  "short_name": "GameDevAdvice",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09111b",
+  "theme_color": "#09111b",
+  "icons": [
+    {
+      "src": "assets/images/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /podcast-show-notes-raw.md
+Disallow: /podcast-show-notes-raw.txt
+Disallow: /episodes-data.json
+Disallow: /source-extract.json
+
+Sitemap: https://www.gamedevadvice.com/sitemap.xml
