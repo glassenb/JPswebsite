@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Podcast Show Notes | Game Dev Advice</title>
+  <meta name="description" content="Complete podcast show notes archive for Game Dev Advice." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow"></div>
+  <nav class="nav wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/images/gda-logo.png" alt="Game Dev Advice logo" />
+      <span>GameDevAdvice</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="https://bookme.name/johnpod" target="_blank" rel="noreferrer">Book Call</a>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <section class="card notes-head">
+      <p class="eyebrow">Archive</p>
+      <h1>Podcast Show Notes</h1>
+      <p>Full migrated show-notes content from the original site. Episodes are grouped into sections for fast reading.</p>
+      <input id="notesSearch" type="search" placeholder="Search episodes, guests, companies..." aria-label="Search show notes" />
+      <p class="notes-meta">Source exports: <a href="podcast-show-notes-raw.md">Markdown</a> and <a href="podcast-show-notes-raw.txt">Text</a>.</p>
+    </section>
+    <section class="card notes-body">
+      <div id="notesContent"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

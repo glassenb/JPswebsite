@@ -1,0 +1,64 @@
+GDA066 | Episode GDA066 - Starting a Game Company, Underserved Developers, New Opportunities, Finding a Publisher, Industry Sustainability, Networking, Navigating Change, MDEV, Being Authentic, and Skee-Ball with Ben Kvalo of Midwest Games
+GDA065 | Episode GDA065 - Creating ANIMAL WELL, Building a Game Engine, Finding Opportunities, Indie Games, Dunkey, Going to DePaul, Having Patience, Publisher BIGMODE, Disdain for Midjourney Assets and Crow Country with Billy Basso of Animal Well
+GDA064 | Episode GDA064 - Working on Marvel’s Spider-Man 2, Artist Turned Designer, Serious Games to Triple A, NASA, Learning to Lead, Player Reaction Videos, Communication Skills, and the Designer’s Journey with Roxanne Splitt of Insomniac Games
+GDA063 | GDA063 - Recruiters Talk Hiring, Job Strategies, Plan B, Call of Duty, Networking, ATSs, The Industry Layoff Trend, Resume Tips, and LinkedIn’s Value with Keith Plesha of Krafton
+GDA062 | GDA062 - Working on Jedi Starfighter, Portfolios, DirectX’s Mission, Embracing AI, the Neuroscience of Play, Empathy, the Industry’s Next Growth Market, and Helping Ukraine with Founder and CEO Sam Glassenberg of Level Ex
+GDA061 | GDA061 - Starting Bungie, UEFN, Teamwork, Making Halo, AI Concerns, Portfolios, UGC, Game Industry Optimism, Diversity, Building EQ, and the Fourth Curtain Podcast with founder and CEO Alex Seropian of Look North World
+GDA060 | GDA060 - From Improv to the Game Industry, Charting Your Path, Being Flexible, Consolidation Concerns, Working with Clients, Future Tech, the M+DEV Conference, and Taking Care of Yourself with Jennifer Javornick of Filament Games
+GDA059 | GDA059 - Video Games Cause Violence Fallacy, Find Your Why, Indie Development, Mental Health Crisis, Neuroplasticity, Forgiveness Matters, VR Deep Dive, Creator Keys, Robotics and More with Ryan Douglas of DeepWell DTx, NeuFluent / Founder, Nextern
+GDA058 | GDA058 - How to Successfully Pitch to Publishers, Learning to Script, the Importance of Sound Design, Chance Encounters, Doing Great Work, Being Calm, FMOD and More with Jeff Linville of Ritual Studios
+GDA057 | GDA057 - The Job Episode - Resume Strategies, Applying For Positions, Portfolios and Websites, Interviewing Tips, and Much More with John Podlasek
+GDA056 | GDA056 - Starting Your Own Studio, BioShock Infinite, Anti-Crunch Culture, Learning Patience, Rendering and Graphics, ChatGPT, and Shifting Business Models with Steve Anichini of Disbelief
+GDA055 | GDA055 - The Pinball Episode with Roger Sharpe from PINBALL: The Man Who Saved the Game
+GDA054 | GDA054 - Get Comfortable Being Uncomfortable, The Last of Us, ChatGPT, Uncanny Valley, Pizza Is Pizza, Compassionate Leadership, Halo 2 Double Team, No Jerks Policy, Document the Results, and Being Unflappable with Ray McCaffrey of Steel Wool Studios
+GDA053 | GDA053 - Skywalker Ranch, Persistence, Game Designer Qualities, Working With Steven Spielberg, Being Bold, The Power of AR and VR, Not Being a Jerk, and Traveling the World with Noah Falstein of The Inspiracy
+GDA052 | GDA052 - Game Jams, Resiliency,Game Dev Resources, The Future, Mentors, Neurodiversity, Bodystorming, Tech Art, Networking, Art Automation, Anxiety, Mixed Reality, and AI with Angel Muniz
+GDA051 | GDA051 - Making RPGs, Remote Manager Challenges, Porting GTA Vice City, How To Get Promoted, the Power of Messaging Apps, German Game Dev, Resident Evil Design, Working in Different Roles, and The Settlers with Jurie Horneman
+GDA050 | GDA050 - QA Into Production, Web3 Challenges, Twitter For Game Dev, New Technologies, Problem Solving, Axie Infinity, and Keeping An Open Mind with Carl Leducq of Altered State Machine and Zero To Play
+GDA049 | GDA049 - Accountability, College Esports, Alto’s Odyssey, Gaming Culture, Winding Paths, Changing Behaviors, Bad Apples, and an Iceberg-Shaped Problem with Jae Lin of the Games and Online Harassment Hotline
+GDA048 | GDA048 - Speeding Up Development, Interviewing Strategies, Game of Thrones, Beginner's Mind, Open Economy Games, The Metaverse, Humility, and Guilty Pleasure Games with Jon Radoff, CEO of Beamable
+GDA047 | GDA047 - Giving Back, Diversity, Self-Promotion, Cultural Revolution, People Skills, Immersive Experiences, and Game Jams with Renee Gittins of the IGDA
+GDA046 | GDA046 - Work with Meaning, Unity, Treating PTSD, Magic Leap, AI, Healthcare Heroes, GDC, and the Future with Skip Rizzo from the USC Institute for Creative Technologies
+GDA045 | GDA045 - Game Dev People, Starting a Studio, Discord’s Power, Send the Resume, Steam’s Dead for Indies, and Dota 2 with Dan Nikolaides from Studio369
+GDA044 | GDA044 - Working on Uncharted, 4-Day Work Week, Crunch, XTC, Psychology in Design, Sustainable Game Development, and the USC Games Program with Richard Lemarchand
+GDA043 | GDA043 - Marathon Not A Sprint, ArtStation Is Key, Seizing Opportunities, Virtual Boy, Paying It Forward, Working In Mexico, Personal Projects, and My Origin Story with Glenn De Leon Garza
+GDA042 | GDA042 - Startup Principles, Working on StarCraft II and Fortnite, Burnout, Empathic Design, UI is Key, Tools Development, VC Ecosystem, Mental Health, and Crossplay with Matt Schembari I welcome Matt Schembari, CEO of Lightforge Games. We begin by discussing his lifelong love of games and how he got his first job in the industry, followed by the other studios he’s worked at. Our discussion pivots into burnout and the effects it has on a person, along with a crisis of identity, and thoughts on mental health. We then discuss the industry turnover rate and constant loss of talent that’s happening, along with the key principles Lightforge Games has been founded on.
+GDA041 | GDA041 - Creativity is a Business, LotR’s Inspiration, Toxic Workplace Cultures, Using Agents, Defining Your Terms, Twitter For Connecting, Asking For Advice, and Creating Friendships with Marta Svetek
+GDA040 | GDA040 - Battlefield Mobile, Gratitude, Getting Sh*t Done, Marvel XP, Bad Interview, Pareto Principle, Game Dev Identity, and Surviving a Layoff with Justin Fischer of Industrial Toys/EA
+GDA039 | GDA039 - Horror Games, Career Strategies, What Publishers Want, Capital Is King, Poland and Israel’s Game Dev Scenes, and Finding Your Own Way with Scott Millard of Feardemic
+GDA037 | GDA037 - Halo 2, Steve Ballmer, IGDA, Gamergate, Star Wars, Diversity and Inclusion, Networking, Going Solo, Cloudpunk, and Developer Leverage with Kate Edwards of Geogrify and the Global Game Jam
+GDA036 | GDA036 - Stack the Job Deck, Canada, Iron Galaxy, PSX Conference, Recruiter Horror Stories, Dot-com Bubble, LT, and Wisdom From Perspective with Adam Boyes of Iron Galaxy Studios
+GDA035 | GDA035 - Interviewing Tips, Global Teams, NY Comic Con, Running LiveOps, Crunching, Mentors, Mass Effect, Austin Game Dev, QA Life, and Relationships Matter with Patrick Moran of Kongregate
+GDA034 | GDA034 - SXSW, Keys to Kickstarter, Smash TV, Editing Challenges, Ready Player One, Games Are Harder Than Film, Persistence, Magic Leap, HoloLens, and Film Festivals with Joshua Tsui of Insert Coin
+GDA033 | GDA033 - Artist Turned Indie Filmmaker, Layoff Transition, New Artist Tools, Actor Types, E3 Stories, Key Skills For Getting Hired, and LA Traffic, with Mehran Torgoley of Cult Cinema
+GDA032 | GDA032 - Creative Directors, Diversity and Inclusion, Level Ex, Your Mutant Ability, Van Halen, Making For Honor, Mythic Quest, Player Motivation, and Hades with Jason VandenBerghe of Level Ex
+GDA031 | GDA031 - Successful Original IP, Design Challenges, Global Teams, Portfolio Matters, Industry Parties, Retro Consoles, GDC Indie Games, and Online Privacy Laws with Clark Stacey of WildWorks
+GDA030 | Episode GDA030 - Travis Scott, Activision Pitches, Good Vs. Bad Producers, EQ, Social Networks, MicroProse, Steve Jobs, Taking the High Road with Chris Hewish
+GDA029 | Episode GDA029 - Making Warcraft II, Breaking Crunch, Disney Infinity, Pitching Investors, Diablo, Animal Talking, Industry Stories, and Parting Advice with Bill Roper
+GDA028 | Episode GDA028 - Working at Epic Games, Avoiding Crunch, Tony Hawk, Better Health, Metallica, The Rookies, Montreal, and Midway Games Floods
+GDA027 | GDA027 PR For Games, Influencers, Working With Nintendo, Metrics Vs. Impact, Value of Live Events, and Relationships Matter with Johner Riehl
+GDA026 | GDA026 - Going Indie, Changing Crunch, Mocap SWAT, Bungie, Wild West Days, Management Lessons, and VR with Richard Lico
+GDA025 | GDA025: Triple-A to Indie, Lessons From Blizzard, Growing Remote Teams, Future Game Trends, Animal Crossing, and Magehunter with Richard Khoo
+GDA024 | GDA 024: COVID-19, VR Meditation, Rubber Duck Debugging, Judas Priest, and Breaking into the Game Industry with Andreja Djokovic
+GDA023 | GDA 023: Indie and Mid-Level Narrative Design, Post-Apocalyptic Worlds, Toxic Gamer Culture, AR/VR, and Online Testing with Edwin McRae
+GDA022 | GDA 022: Console Wars, Oculus, SXSW, Palmer Luckey, Sonic the Hedgehog, and Facebook Concerns with Blake J. Harris
+GDA021 | GDA 021: Indie Dev Challenges, AI, Spatial Computing, Fortnite, New Platforms, and Predator VR with David Turkiewicz
+GDA020 | GDA 020: Mid-Tier Indie Vs. Triple-A, Game Engines, Star Wars AR, VR Challenges, Going Viral, and Gender Diversity with Chip Sineni
+GDA019 | GDA 019: When Coin-Op was King, NBA Jam, the ‘90s, Pakistan, Sega, Shaq, and Book Publishing with Reyan Ali
+GDA018 | GDA 018: Skywalker Ranch, Making Toys, Crunch Culture, Hong Kong Concerns, EA, Being an Expat in Bangkok with Chris Nicolella
+GDA017 | GDA 017: The World’s Biggest Arcade and More with Doc Mack of Galloping Ghost
+GDA016 | GDA 016: Headhunter To Designer, Layoffs, Self Publishing, and Scapegoating Games with JJ Williams of NetherRealm Studios
+GDA015 | GDA 015: Comics, Crazy Game Submissions, Careers, Industry Rant, and Production with Nick Laing of Amazon Games
+GDA014 | GDA 014: Triple-A Art, Roots of Mocap, SonyPlayStation, Being a Problem Solver
+GDA013 | GDA 013: Indie Game Dev, Rick and Morty, Double Fine and Being in the Game Press, with Chris Johnson of the Player One Podcast
+GDA012 | GDA 012: Running An Indie Game Studio, Loot Boxes, AR, Markiplier, and Producers, with Tom Eastman and Ben Perez of Trinket Studios
+GDA011 | GDA 011: Crunch Culture & What You Can Do To Escape...Hint, It Ain't On Twitter
+GDA010 | GDA 010: NBA Jam BOOMSHAKALAKA!!, Shaq, Dota, Rage 2, The Twilight Zone and Pins with Tim Kitzrow
+GDA009 | GDA 009: PUBG, Red Dead 2, Taking Risks, Freelancing, Game Dev, VR and a Lawsuit
+GDA007 | GDA 007: Getting Hired, Learning New Tools, VR, Layoffs, Unionizing, and Trends with Humberto (Tito) Gamboa
+GDA006 | GDA 006: AR, VR, Game Industry Trends, Unity, and Early Mobile Phone Game Dev with Patrick Curry
+GDA005 | GDA 005: Unpaid Intern, TNA Wrestling, Hard Knocks, and Freelancing Tips, Pt. 2 with Mike Antonicelli
+GDA004 | GDA 004: Unpaid Intern, TNA Wrestling, Hard Knocks, and Freelancing Tips, Pt. 1 with Mike Antonicelli
+GDA003 | GDA 003: James Bond, Ultima VII, 80's Game Dev, Writing, Volatility, and GWAR! with Raymond Benson
+GDA002 | GDA 002: SEGA, Midway, Interviewing Tips, Ringling, VR, and Immersion Therapy with Martin Murphy
+GDA001 | GDA 001: Interviewing, teaching, triple-A vs indie, and fixing game dev crunch with Heinz Schuller

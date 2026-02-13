@@ -1,0 +1,44 @@
+{
+  "home": {
+    "title": "Game Dev Advice | Gaming Podcast",
+    "lines": [],
+    "images": [
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/5bd920d4ec4eb7e4ba160dd3/e43188d4-db01-4333-b6c3-f15a3dbe5255/GameDevAdviceframed_3px+USE+THIS+NOW+INSTEAD.png?format=1500w",
+        "alt": "GameDevAdvice.com",
+        "w": 1500,
+        "h": 1500
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/5bd920d4ec4eb7e4ba160dd3/e43188d4-db01-4333-b6c3-f15a3dbe5255/GameDevAdviceframed_3px+USE+THIS+NOW+INSTEAD.png?format=1500w",
+        "alt": "GameDevAdvice.com",
+        "w": 1500,
+        "h": 1500
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/5bd920d4ec4eb7e4ba160dd3/3210af15-1747-43e1-8d9b-afd842a20539/YouTube+icon.jpeg",
+        "alt": "",
+        "w": 404,
+        "h": 226
+      }
+    ]
+  },
+  "notes": {
+    "title": "Podcast Show Notes Game Dev Advice — GameDevAdvice.com The Game Developer's Podcast",
+    "lines": [],
+    "images": [
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/5bd920d4ec4eb7e4ba160dd3/e43188d4-db01-4333-b6c3-f15a3dbe5255/GameDevAdviceframed_3px+USE+THIS+NOW+INSTEAD.png?format=1500w",
+        "alt": "GameDevAdvice.com",
+        "w": 1500,
+        "h": 1500
+      },
+      {
+        "src": "https://images.squarespace-cdn.com/content/v1/5bd920d4ec4eb7e4ba160dd3/e43188d4-db01-4333-b6c3-f15a3dbe5255/GameDevAdviceframed_3px+USE+THIS+NOW+INSTEAD.png?format=1500w",
+        "alt": "GameDevAdvice.com",
+        "w": 1500,
+        "h": 1500
+      }
+    ]
+  }
+}
